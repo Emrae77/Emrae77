@@ -3,10 +3,9 @@
 Data & Analytics student at George Brown College, focused on building data projects around customer behavior, contact centres, and applied AI.
 
 ### What I’m interested in
-
+- 🏦 Banking & fintech data use cases  
 - 📊 Customer & contact centre analytics  
 - 🤖 Applied AI & machine learning  
-- 🏦 Banking & fintech data use cases  
 - ☁️ Cloud tools for data pipelines & ML
 
 ### What I’m working on
